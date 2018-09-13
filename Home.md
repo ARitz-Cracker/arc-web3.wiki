@@ -1,1 +1,1 @@
-Learn to use my thing
+Learn to use my thing. Click links on the side to learn.
