@@ -1,4 +1,4 @@
-# Promise(string) Web3Connection.clientVersion()
+## [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) Web3Connection.clientVersion()
 
 Returns a string containing whatever the endpoint feels like. Usually its name and version.
 
