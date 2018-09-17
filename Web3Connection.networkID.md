@@ -1,4 +1,4 @@
-## [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) Web3Connection.networkID()
+## [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) [Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection).networkID()
 
 Returns the current network ID. Common values are:
 * `1`: Ethereum Mainnet (Or an improperly configured custom network)
