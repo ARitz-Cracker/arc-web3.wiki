@@ -1,4 +1,3 @@
-# Type "Buffer"
 This library is intended to work well with both modern web browsers and NodeJS. 
 
 * If you're working in NodeJS, when the documentation uses "Buffer" as an argument type, it's referring to [NodeJS Buffer objects.](https://nodejs.org/dist/latest/docs/api/buffer.html)
