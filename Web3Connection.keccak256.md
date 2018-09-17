@@ -1,6 +1,6 @@
 # Promise(Buffer) Web3Connection.keccak256(Buffer)
 
-Hashes the given data. You should probably use the `js-sha3` library... Unless making the endpoint do the work is really what you want.
+Hashes the given data. You should probably use the `js-sha3` library... Unless making the endpoint do the work and suffering from the consequences of latency is really what you want.
 
 ```js
 const Web3Connection = require("./arc-web3").Web3Connection;
