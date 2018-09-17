@@ -1,4 +1,4 @@
-# Promise(Buffer) Web3Connection.keccak256(Buffer)
+## [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)([Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Argument-type-%22Buffer%22)) Web3Connection.keccak256([Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Argument-type-%22Buffer%22))
 
 Hashes the given data. You should probably use the `js-sha3` library... Unless making the endpoint do the work and suffering from the consequences of latency is really what you want.
 
