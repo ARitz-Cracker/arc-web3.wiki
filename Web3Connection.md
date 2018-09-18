@@ -8,7 +8,25 @@ const web3 = new Web3Connection("http://192.168.5.5:8545");
 ```
 
 Methods:
-* TODO
+* [Promise(String) clientVersion()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisestring-web3connectionclientversion)
+* [Promise(Buffer) keccak256(Buffer)](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisebuffer-web3connectionkeccak256buffer)
+* [Promise(Number) networkID()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectionnetworkid)
+* [Promise(Number) networkPeerCount()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectionnetworkpeercount)
+* [Promise(Number) protocolVersion()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectionprotocolversion)
+* [Promise(Boolean || SyncStatus) isSyncing()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseboolean--syncstatus-web3connectionissyncing)
+* [Promise(Boolean) isMining()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseboolean-web3connectionismining)
+* [Promise(AddressString) coinbase()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseaddressstring-web3connectioncoinbase)
+* [Promise(BigNumber) gasPrice()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisebignumber-web3connectiongasprice)
+* [Promise(Number) blockNumber()](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectionblocknumber)
+* [Promise(Number) getTransactionCount(AddressString[,Number])](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectiongettransactioncountaddressstringnumber)
+* [Promise(Number) getBlockTransactionCount([String || Number])](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectiongetblocktransactioncountstring--number)
+* [Promise(Number) getUncleCount([String || Number])](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisenumber-web3connectiongetunclecountstring--number)
+* [Promise(Buffer) getCode(AddressString)](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisebuffer-web3connectiongetcodeaddressstring)
+* [Promise(String) sendRawTransaction(Buffer)](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promisestring-web3connectionsendrawtransactionbuffer)
+* [Promise(EthereumBlock) getBlock([String || Number])](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseethereumblock-web3connectiongetblockstring--number)
+* [Promise(EthereumTransaction) getTransaction(String || Number[,Number])](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseethereumtransaction-web3connectiongettransactionstring--numbernumber)
+* [Promise(EthereumTransactionReceipt) getTransactionReceipt(String)](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseethereumtransactionreceipt-web3connectiongettransactionreceiptstring)
+* [Promise(EthereumBlock) getUncle(String || Number,Number)](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection#promiseethereumblock-web3connectiongetunclestring--numbernumber)
 
 
 ***
