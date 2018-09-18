@@ -1,0 +1,2 @@
+An `EthereumABI` is an Array containing all the information this library needs to interface with a Smart Contract. To get an ABI from an already existing contract, go to the Ether scan page for that contract, click on "Code", then click "Copy ABI"
+![Visual instructions](https://puu.sh/BxaD8/c1b5cde7fd.png)
