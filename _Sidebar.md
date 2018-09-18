@@ -14,3 +14,8 @@
 
 ### Classes
 * [Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection)
+
+### Special types
+* [BigNumber](https://github.com/ARitz-Cracker/arc-web3/wiki/BigNumber)
+* [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer)
+* [AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)
