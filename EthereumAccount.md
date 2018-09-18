@@ -4,7 +4,9 @@ Properties:
 * ([AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)) `address`: The account's address.
 
 Methods:
-* TODO
+* [constructor](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#new-ethereumaccountaddressstring--privatekeybuffer)
+* [balance](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#promisebignumber-ethereumaccountbalancenumber)
+* [transfer](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#promisesubmittedtransaction-ethereumaccounttransferethereumaccount--addressstringbignumber)
 
 ***
 ## new EthereumAccount([AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString) || [PrivateKeyBuffer](https://github.com/ARitz-Cracker/arc-web3/wiki/PrivateKeyBuffer))
