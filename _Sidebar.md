@@ -7,9 +7,10 @@
 * [EthereumABIParseError](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABIParseError)
 
 ### Structs
-* [EthereumABIParseError](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABIParseError)
-* [EthereumABIParseError](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABIParseError)
-* [EthereumABIParseError](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABIParseError)
+* [SyncStatus](https://github.com/ARitz-Cracker/arc-web3/wiki/SyncStatus)
+* [EthereumTransaction](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransaction)
+* [EthereumTransactionReceipt](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransactionReceipt)
+* [EthereumBlock](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumBlock)
 
 ### Classes
 * [Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection)
