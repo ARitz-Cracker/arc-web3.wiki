@@ -1,0 +1,1 @@
+A [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer) 32 bytes long. Hopefully cryptographically secure enough to be used to sign transactions.
