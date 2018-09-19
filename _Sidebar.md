@@ -14,8 +14,13 @@
 
 ### Classes
 * [Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection)
+* [EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)
+* [EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract)
+* [EthereumContractResult](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractResult)
 
 ### Special types
 * [BigNumber](https://github.com/ARitz-Cracker/arc-web3/wiki/BigNumber)
 * [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer)
 * [AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)
+* [PrivateKeyBuffer](https://github.com/ARitz-Cracker/arc-web3/wiki/PrivateKeyBuffer)
+* [EthereumABI](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABI)
