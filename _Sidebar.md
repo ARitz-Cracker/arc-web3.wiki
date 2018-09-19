@@ -6,19 +6,19 @@
 * [EthereumContractRevertError](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractRevertError)
 * [EthereumABIParseError](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABIParseError)
 
-### Structs
-* [SyncStatus](https://github.com/ARitz-Cracker/arc-web3/wiki/SyncStatus)
-* [EthereumTransaction](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransaction)
-* [EthereumTransactionReceipt](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransactionReceipt)
-* [EthereumBlock](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumBlock)
-
 ### Classes
 * [Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection)
 * [EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)
 * [EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract)
 * [EthereumContractResult](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractResult)
 
-### Special types
+### Structs (Reference)
+* [SyncStatus](https://github.com/ARitz-Cracker/arc-web3/wiki/SyncStatus)
+* [EthereumTransaction](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransaction)
+* [EthereumTransactionReceipt](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransactionReceipt)
+* [EthereumBlock](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumBlock)
+
+### Special types (Reference)
 * [BigNumber](https://github.com/ARitz-Cracker/arc-web3/wiki/BigNumber)
 * [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer)
 * [AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)
