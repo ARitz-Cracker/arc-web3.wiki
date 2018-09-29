@@ -31,7 +31,7 @@ await C.test(8); // 8
 await C.test("8"); // 4
 await C.test() // Error: Expected 1 argument.
 ```
-However, there are cases where the function to use cannot be determined. JavaScript doesn't have typed arrays, only arrays. If the array is empty, there's no way to determine the type of the objects in the array. When ambiguity like this occurs, it's best to select the function using its name _and_ argument types.
+However, there are cases where the function to use cannot be determined. In JavaScript, an array can contain any type. If the array is empty, there's no way to determine the type of the objects in the array. When ambiguity like this occurs, it's best to select the function using its name _and_ argument types.
 
 Solidity:
 ```
