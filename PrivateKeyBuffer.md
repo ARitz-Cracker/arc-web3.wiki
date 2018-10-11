@@ -1,1 +1,1 @@
-A [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer) 32 bytes long. Hopefully cryptographically secure enough to be used to sign transactions.
+A [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer) 32 bytes long. Hopefully cryptographically secure enough to be used to sign transactions. If you're not using a cryptographically secure algorithm to generate these, or if you don't know what that means, then you probably shouldn't be creating your own private keys.
