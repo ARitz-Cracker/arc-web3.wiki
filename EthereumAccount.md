@@ -8,7 +8,7 @@ Methods:
 * [balance](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#promisebignumber-ethereumaccountbalancenumber)
 
 ***
-## new EthereumAccount([AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString) || [PrivateKeyBuffer](https://github.com/ARitz-Cracker/arc-web3/wiki/PrivateKeyBuffer))
+## new EthereumAccount([AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString))
 
 EthereumAccounts only act as an abstraction to check an account balance in a more object-oriented way. If you want to send wei or write to contracts, you must use the 
 
