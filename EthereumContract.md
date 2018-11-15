@@ -9,7 +9,7 @@ Properties:
 * ([EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)) `_account:` If you want to know the contract's ether balance, this is where you'd get that.
 * ([EthereumContractEventEmitter](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractEventEmitter)) `_events:` This is how you access current and previous logs 
 
-Note: `_account` and `_events` have underscore prefixes in order to prevent conflict with publicly accessible solidity variable names `account` and `events`. If your contract actually has functions or public variables named `_account` or `_events`. 
+Note: `_account` and `_events` have underscore prefixes in order to prevent conflict with publicly accessible solidity variable names `account` and `events`. If your contract actually has functions or public variables named `_account` or `_events`, you'll have to access them with using `EthereumContract["_account()"]` or `EthereumContract["_events()"]`
 
 Methods:
 * Defined by ABI (see below)
