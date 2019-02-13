@@ -6,10 +6,11 @@ Properties:
   * (Array) `abiSelectors`: An array of function selectors. (Not hashed)
   * (Web3Connection)  `connection`: The connection this contract uses (Changing this might break things so don't do it)
   * (EthereumAccount) `account`: See below
-* ([EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)) `_account:` If you want to know the contract's ether balance, this is where you'd get that.
-* ([EthereumContractEventEmitter](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractEventEmitter)) `_events:` This is how you access current and previous logs 
+* ([EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)) `_account`: If you want to know the contract's ether balance, this is where you'd get that.
+* ([AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)) `address`: The address of this smart contract
+* ([EthereumContractEventEmitter](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractEventEmitter)) `event`:  This is how you access current and previous logs 
 
-Note: `_account` and `_events` have underscore prefixes in order to prevent conflict with publicly accessible solidity variable names `account` and `events`. If your contract actually has functions or public variables named `_account` or `_events`, you'll have to access them with using `EthereumContract["_account()"]` or `EthereumContract["_events()"]`
+Note: `_account` have underscore prefixes in order to prevent conflict with publicly accessible solidity variable name `account`. If your contract actually has functions or public variables named `_account` you'll have to access them with using `EthereumContract["_account()"]`. `address` and `event` will not have a conflict as those are reserved solidity key-words.
 
 Methods:
 * Defined by ABI (see below)
