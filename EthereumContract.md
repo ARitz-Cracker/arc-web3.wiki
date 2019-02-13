@@ -34,7 +34,7 @@ Click the links above to learn more.
 ```
 
 ***
-## Promise([SubmittedTransaction](https://github.com/ARitz-Cracker/arc-web3/wiki/SubmittedTransaction)) EthereumContract.[ABIDefinedWriteFunction](https://github.com/ARitz-Cracker/arc-web3/wiki/ABIDefinedFunction)([ABIDefinedType](https://github.com/ARitz-Cracker/arc-web3/wiki/ABIDefinedType)[,...])
+## Promise([TransactionHash](https://github.com/ARitz-Cracker/arc-web3/wiki/TransactionHash)) EthereumContract.[ABIDefinedWriteFunction](https://github.com/ARitz-Cracker/arc-web3/wiki/ABIDefinedFunction)([ABIDefinedType](https://github.com/ARitz-Cracker/arc-web3/wiki/ABIDefinedType)[,...])
 
 Click the links above to learn more.
 
