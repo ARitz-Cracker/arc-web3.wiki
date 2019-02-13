@@ -54,7 +54,7 @@ Listens for events happening on the blockchain.
   * `[[A, B], [A, B]]` "(A OR B) in first position AND (A OR B) in second position (and anything after)"
 * `fromBlock` if not null, then all events since this block will be fetched and passed to the callback.
 * `toBlock` if null, then the event will be listened to until `unlisten` is called. If not null, then the `callback` will stop being called after this block was reached. This parameter is ignored if `fromBlock` is null.
-* `callback` a function that will be called with a [EthereumEvent](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumEvent) as its first and only parameter. If this function is asynchronous, then it won't be called again until it resolves. Events will be placed on a queue. Mind you that if your callback never resolves, then you'll lock up the library. _Also, make sure your callback doesn't throw! Handle your Errors!_ 
+* `callback` a function that will be called with an [EthereumEvent](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumEvent) as its first and only parameter. If this function is asynchronous, then it won't be called again until it resolves. Events will be placed on a queue. Mind you that if your callback never resolves, then you'll lock up the library. _Also, make sure your callback doesn't throw! Handle your Errors!_ 
 
 This function resolved when the search range between `fromBlock` and `toBlock` or between `fromBlock` and the current block is finished.
 
