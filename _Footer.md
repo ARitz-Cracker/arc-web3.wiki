@@ -1,1 +1,1 @@
-The documentation and the library itself isn't feature-complete. Don't expect any degree of professionalism until I'm done.
+The documentation and the library itself isn't feature-complete.
