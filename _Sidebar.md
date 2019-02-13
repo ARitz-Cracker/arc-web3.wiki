@@ -11,6 +11,7 @@
 * [EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)
 * [EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract)
 * [EthereumContractResult](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractResult)
+* [EthereumContractEventEmitter](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractEventEmitter)
 * [BigNumber](https://github.com/ARitz-Cracker/arc-web3/wiki/BigNumber)
 
 ### Structs (Reference)
