@@ -1,1 +1,0 @@
-Currently this library cannot sign transactions. This page is a placeholder until that part is finished.
