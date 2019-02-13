@@ -6,6 +6,8 @@ Properties:
 Methods:
 * [constructor](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#new-ethereumaccountaddressstring)
 * [balance](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#promisebignumber-ethereumaccountbalancenumber)
+* [setSenderFor](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#ethereumaccountsetsenderforethereumcontract)
+* [setSignerFor](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount#ethereumaccountsetsignerforethereumcontract)
 
 ***
 ## new EthereumAccount([Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection), [AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString))
