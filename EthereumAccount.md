@@ -22,12 +22,14 @@ Returns the accounts balance in wei. If you want the ether value, divide by `1e1
 ```js
 // No example. (Feel free to suggest one!)
 ```
+***
 ## EthereumAccount.setSenderFor([EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract))
 
 Any future calls to the specified contract will set the `msg.sender` value to this EthereumAccount by default.
 ```js
 // No example. (Feel free to suggest one!)
 ```
+***
 ## EthereumAccount.setSignerFor([EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract))
 
 Alias of the above function. You can't actually use this to sign transactions. Attempting to call a writable function after setting an EthereumAccount as the signer will throw an error. If you want to call writable functions, then you should use an [EthereumAccountSignable](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccountSignable).
