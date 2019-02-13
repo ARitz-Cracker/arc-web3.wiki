@@ -19,6 +19,7 @@
 * [EthereumTransaction](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransaction)
 * [EthereumTransactionReceipt](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumTransactionReceipt)
 * [EthereumBlock](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumBlock)
+* [EthereumEvent](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumEvent)
 
 ### Special types (Reference)
 * [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer)
