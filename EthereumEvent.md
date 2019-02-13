@@ -1,5 +1,4 @@
-Blocks in Ethereum make up a chain. The _blockchain_ hahahahahahaha
-Anyway, in this documentation, `EthereumBlock` is an object with the following properties:
+`EthereumEvent` is an object with the following properties:
 * (Boolean) `removed`: when the log was removed, due to a chain reorganization. `false` if it's a valid log.
 * (Number) `logIndex`: The log index position in the block.
 * (Number) `transactionIndex`: The transaction's block index from where this log was created from.
