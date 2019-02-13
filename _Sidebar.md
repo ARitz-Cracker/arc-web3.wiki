@@ -10,6 +10,7 @@
 * [Web3Connection](https://github.com/ARitz-Cracker/arc-web3/wiki/Web3Connection)
 * [EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)
 * [EthereumAccountSignable](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccountSignable)
+* [EthereumAccountKeyring](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccountKeyring)
 * [EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract)
 * [EthereumContractResult](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractResult)
 * [EthereumContractEventEmitter](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractEventEmitter)
