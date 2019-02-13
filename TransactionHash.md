@@ -1,0 +1,1 @@
+a `TransactionHash` is a 32-byte long hash represented in hexadecimal as a string. It starts with "0x", making the string 66 characters long. It is used to reference transactions.
