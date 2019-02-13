@@ -10,7 +10,7 @@ Methods:
 ***
 ## new EthereumAccount([AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString))
 
-EthereumAccounts only act as an abstraction to check an account balance in a more object-oriented way. If you want to send wei or write to contracts, you must use the 
+EthereumAccounts only act as an abstraction to check an account balance in a more object-oriented way.
 
 ```js
 // No example. (Feel free to suggest one!)
