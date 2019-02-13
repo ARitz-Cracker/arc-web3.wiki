@@ -22,5 +22,6 @@
 ### Special types (Reference)
 * [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer)
 * [AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)
+* [TransactionHash](https://github.com/ARitz-Cracker/arc-web3/wiki/TransactionHash)
 * [PrivateKeyBuffer](https://github.com/ARitz-Cracker/arc-web3/wiki/PrivateKeyBuffer)
 * [EthereumABI](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumABI)
