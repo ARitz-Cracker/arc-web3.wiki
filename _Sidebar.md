@@ -11,6 +11,7 @@
 * [EthereumAccount](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumAccount)
 * [EthereumContract](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContract)
 * [EthereumContractResult](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractResult)
+* [BigNumber](https://github.com/ARitz-Cracker/arc-web3/wiki/BigNumber)
 
 ### Structs (Reference)
 * [SyncStatus](https://github.com/ARitz-Cracker/arc-web3/wiki/SyncStatus)
@@ -19,7 +20,6 @@
 * [EthereumBlock](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumBlock)
 
 ### Special types (Reference)
-* [BigNumber](https://github.com/ARitz-Cracker/arc-web3/wiki/BigNumber)
 * [Buffer](https://github.com/ARitz-Cracker/arc-web3/wiki/Buffer)
 * [AddressString](https://github.com/ARitz-Cracker/arc-web3/wiki/AddressString)
 * [PrivateKeyBuffer](https://github.com/ARitz-Cracker/arc-web3/wiki/PrivateKeyBuffer)
