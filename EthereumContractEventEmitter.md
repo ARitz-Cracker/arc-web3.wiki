@@ -8,7 +8,6 @@ Methods:
 * [off](https://github.com/ARitz-Cracker/arc-web3/wiki/EthereumContractEventEmitter#ethereumcontracteventemitteroffstring-eventname-any-topics-function-callback)
 * [addListener]()
 * [removeListener]()
-* [blockRange]
 
 ## EthereumContractEventEmitter.on(String eventName, [...Any topics,] Function callback);
 
