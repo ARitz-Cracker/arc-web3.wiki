@@ -19,10 +19,10 @@ This library does its best to translate Solidity data types in to JavaScript dat
 | ufixed | (Currently not supported) |
 | fixed | (Currently not supported) |
 | address | AddressString | EthereumAccount and EthereumContract also accepted for function arguments |
-| bytes1 | Buffer | Buffer length must equal 1 |
+| bytes1 | Buffer/Uint8Array | Buffer length must equal 1 |
 | ... | ... |
-| bytes32 | Buffer | Buffer length must equal 32 |
-| bytes | Buffer |
+| bytes32 | Buffer/Uint8Array | Buffer length must equal 32 |
+| bytes | Buffer/Uint8Array |
 | string | String |
 | \<anyAboveType\>[N] | Array | Array length must be equal to N
 | \<anyAboveType\>[] | Array |
