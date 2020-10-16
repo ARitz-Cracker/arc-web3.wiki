@@ -1,6 +1,6 @@
 This is the bridge between your plebeian centralized computer and the Godly Ethereum network. (Node not included)
 
-Right now HTTP, HTTPS, and WebSocket is supported.
+Right now HTTP, HTTPS, and WebSocket, and whatever happens to be in `window.ethereum` is supported.
 
 ```js
 const Web3Connection = require("arc-web3").Web3Connection;
